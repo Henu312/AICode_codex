@@ -1,0 +1,3 @@
+D:/data/codex/粘贴板/build/CMakeFiles/ClipboardHistoryTool.dir
+D:/data/codex/粘贴板/build/CMakeFiles/ALL_BUILD.dir
+D:/data/codex/粘贴板/build/CMakeFiles/ZERO_CHECK.dir
